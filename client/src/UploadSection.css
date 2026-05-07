@@ -1,0 +1,49 @@
+.upload-wrapper {
+  width: 80%;
+  margin: 40px auto;
+}
+
+.info-box {
+  background-color: #eef4ff;
+  border: 1px solid #bfdbfe;
+
+  padding: 16px;
+  border-radius: 10px;
+
+  margin-bottom: 30px;
+}
+
+.info-box p {
+  color: #2563eb;
+  font-size: 15px;
+}
+
+.upload-box {
+  background-color: white;
+
+  border: 2px dashed #cbd5e1;
+  border-radius: 16px;
+
+  padding: 80px 20px;
+
+  text-align: center;
+}
+
+.upload-icon {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.upload-box h2 {
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.upload-box p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.upload-box input {
+  margin-top: 10px;
+}
